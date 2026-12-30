@@ -283,6 +283,21 @@ dependencies = [
 ]
 
 [[package]]
+name = "aster-kvm"
+version = "0.1.0"
+dependencies = [
+ "align_ext",
+ "aster-core",
+ "component",
+ "device-id",
+ "int-to-c-enum",
+ "ostd",
+ "ostd-pod",
+ "x86_64",
+ "zerocopy",
+]
+
+[[package]]
 name = "aster-logger"
 version = "0.1.0"
 dependencies = [
@@ -492,6 +507,7 @@ dependencies = [
  "aster-core",
  "aster-drm",
  "aster-i8042",
+ "aster-kvm",
  "aster-simpledrm",
  "aster-uart",
  "ostd",

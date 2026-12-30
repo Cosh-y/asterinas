@@ -49,15 +49,15 @@ pub mod events;
 pub mod fs;
 mod init;
 mod ipc;
-mod net;
+pub mod net;
 pub mod power;
 pub mod prelude;
 pub mod process;
 mod sched;
 pub mod security;
 mod syscall;
-mod thread;
-mod time;
+pub mod thread;
+pub mod time;
 pub mod util;
 // TODO: Add vDSO support for LoongArch.
 #[cfg(not(target_arch = "loongarch64"))]
